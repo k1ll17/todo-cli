@@ -30,7 +30,6 @@
 todo-cli/
 ├── todo.py
 ├── tasks.json
-├── TERMINAL_COMMANDS.txt
 └── README.md
 
 
