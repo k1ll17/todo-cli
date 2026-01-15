@@ -77,8 +77,10 @@ bash
 $ python3 todo.py add "Выучить argparse"
 Задача добавлена
 
+
 $ python3 todo.py list
 1. Выучить argparse
+
 
 $ python3 todo.py remove 1
 Удалена задача: Выучить argparse
